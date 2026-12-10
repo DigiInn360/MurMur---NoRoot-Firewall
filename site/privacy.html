@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: Murmur by DigiInn360</title>
+<meta name="description" content="Murmur's privacy policy. Murmur processes your network traffic on your phone and does not collect, sell or share your data.">
+<link rel="canonical" href="https://digiinn360.github.io/MurMur---NoRoot-Firewall/privacy.html">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="assets/brand/digiinn360_mark.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/digiinn360_mark.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="./" aria-label="Murmur by DigiInn360, home">
+      <img src="assets/brand/digiinn360_mark.png" alt="" width="30" height="36">
+      <span class="mark-text"><span class="name">Murmur</span><span class="by">by DigiInn360</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="./#features">Features</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="./#get">Get it</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap doc-grid">
+    <aside>
+      <h1>Privacy policy</h1>
+      <p class="meta">Effective 10 December 2026<br>
+      Developer: DigiInn360<br>
+      Contact: <a href="mailto:business@digiinn360.com">business@digiinn360.com</a></p>
+      <nav aria-label="On this page">
+        <ol>
+          <li><a href="#short">The short version</a></li>
+          <li><a href="#vpn">How Murmur uses the VPN</a></li>
+          <li><a href="#stored">What is stored</a></li>
+          <li><a href="#leaves">What leaves your device</a></li>
+          <li><a href="#permissions">Permissions</a></li>
+          <li><a href="#changes">Children and changes</a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <article class="prose">
+      <h2 id="short">The short version</h2>
+      <p class="short">Murmur watches your phone's network traffic so it can show it to you and block what you choose. All of that happens on your phone. We do not receive, collect, sell or share your traffic, your connection history or any personal data.</p>
+      <p>Murmur has no accounts, no analytics, no advertising and no servers that your data is sent to. This policy covers the Murmur app for Android and this website.</p>
+
+      <h2 id="vpn">How Murmur uses Android's VPN</h2>
+      <p>Murmur uses Android's VpnService to create a local VPN on your device. Your apps' network traffic passes through this local VPN so Murmur can:</p>
+      <ul>
+        <li>show each connection: which app made it, the destination, and how much data moved;</li>
+        <li>block connections from apps or to domains you choose, and to destinations on threat lists you enable;</li>
+        <li>record traffic to a capture file, only when you start a recording in Pro mode.</li>
+      </ul>
+      <p>The VPN does not send your traffic to the developer or to any third-party VPN server. Your apps' traffic continues to the same destinations it would reach without Murmur.</p>
+      <p>The app explains this and asks you to confirm before Android shows its own VPN permission dialog. You can stop the VPN at any time from Murmur's notification or the Quick Settings tile.</p>
+
+      <h2 id="stored">What Murmur stores on your device</h2>
+      <ul>
+        <li>Connection details: app name and package, destination domain and IP address, port, protocol, times, and amounts of data.</li>
+        <li>In Pro mode: the first bytes (up to 512) of a connection's outgoing data, and capture files you choose to record.</li>
+        <li>Your block rules and your settings.</li>
+      </ul>
+      <p>This information stays in Murmur's private storage on your device and is not included in Android cloud backups. Delete the connection log any time in Settings, Clear connection log. Uninstalling Murmur deletes everything it stored.</p>
+      <p>Murmur does not decrypt encrypted (HTTPS or TLS) traffic and cannot read its contents.</p>
+
+      <h2 id="leaves">What leaves your device</h2>
+      <p>Only what your apps were already sending, plus:</p>
+      <ul>
+        <li><strong>DNS lookups.</strong> While the VPN is on, your apps' DNS queries are forwarded to the DNS server selected in Settings: Cloudflare 1.1.1.1 by default, or Quad9, Google, AdGuard or a server you enter. That provider's privacy policy applies to those lookups, as it would on any phone using that server.</li>
+        <li><strong>Threat list updates.</strong> When threat lists are updated, Murmur downloads them from their public publishers. These requests carry no information about your traffic or about you beyond what any internet request reveals, such as your IP address.</li>
+        <li><strong>Files you export.</strong> When you share a capture or export your settings, the file goes where you send it. Murmur never sends files on its own.</li>
+      </ul>
+      <p>This website sets no cookies, runs no analytics and loads nothing from other servers. Your host may keep standard server logs.</p>
+
+      <h2 id="permissions">Permissions</h2>
+      <ul>
+        <li><strong>VPN:</strong> to create the local VPN described above.</li>
+        <li><strong>Notifications:</strong> to show the required notification while Murmur is listening.</li>
+        <li><strong>Foreground service:</strong> to keep the local VPN running while monitoring is on.</li>
+        <li><strong>Run at startup:</strong> only used if you turn on Start with the phone.</li>
+        <li><strong>Installed apps:</strong> to show which app made each connection and to let you block apps. The list never leaves your device.</li>
+      </ul>
+
+      <h2 id="changes">Children and changes</h2>
+      <p>Murmur is not directed at children and does not knowingly collect data from anyone.</p>
+      <p>If this policy changes, the new version will be published at this address with a new effective date. If a change would ever involve data leaving your device, the app will ask for your consent first.</p>
+      <p>Questions: <a href="mailto:business@digiinn360.com">business@digiinn360.com</a></p>
+    </article>
+  </div>
+</main>
+
+<footer class="foot" style="padding-top:48px">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand"><img src="assets/brand/digiinn360_logo_ink.png" alt="DigiInn360" width="100" height="30"><span>Security engineered by DigiInn360</span></div>
+      <p><small>&copy; 2026 DigiInn360. Murmur by DigiInn360, a no-root firewall and network monitor for Android.</small></p>
+    </div>
+    <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+  </div>
+</footer>
+</body>
+</html>

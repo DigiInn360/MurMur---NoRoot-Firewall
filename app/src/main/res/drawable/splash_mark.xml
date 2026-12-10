@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 splash icon: 288dp canvas, visible circle 192dp. DigiInn360 shield mark centred. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="96dp" android:height="114dp" android:gravity="center">
+        <bitmap android:src="@drawable/digiinn360_mark" android:gravity="fill" android:filter="true" />
+    </item>
+</layer-list>

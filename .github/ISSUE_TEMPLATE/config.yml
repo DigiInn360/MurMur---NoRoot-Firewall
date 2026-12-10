@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/DigiInn360/MurMur---NoRoot-Firewall/security/advisories/new
+    about: Please report security issues privately.
+  - name: DigiInn360
+    url: https://digiinn360.com
+    about: Security services and products from the team behind Murmur.

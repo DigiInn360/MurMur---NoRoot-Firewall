@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============ Onboarding ============ -->
+    <string name="onb_step">Step %1$d of %2$d</string>
+    <string name="onb_continue">Continue</string>
+    <string name="onb_back">Back</string>
+
+    <string name="onb_brand_name">Murmur</string>
+    <string name="onb_brand_line">A DigiInn360 security product</string>
+    <string name="onb_board_headline">Departures</string>
+    <string name="onb_welcome_title">Every app on your phone is talking.</string>
+    <string name="onb_welcome_body">Murmur shows each connection as it leaves, like departures on a station board: which app, where it is going and how much it sent. Block anything you don\'t trust with one tap.</string>
+    <string name="onb_board_caption">Example connections</string>
+    <string name="onb_board_a11y">Example board. Weather app to weather.example.com, done. Flashlight app to ads.tracker.example, cancelled. Wallpapers app to c2.badhost.example, threat.</string>
+
+    <string name="onb_notif_title">Keep the board running</string>
+    <string name="onb_notif_body">While Murmur is listening, Android requires a notification that stays in your shade. It shows that monitoring is on and lets you stop it with one tap.</string>
+    <string name="onb_notif_body_2">Murmur does not use notifications for promotions.</string>
+    <string name="onb_notif_allow">Allow notifications</string>
+    <string name="onb_notif_skip">Skip</string>
+    <string name="onb_notif_granted">Notifications are allowed.</string>
+    <string name="onb_notif_not_needed">This version of Android shows the notification without asking.</string>
+    <string name="onb_notif_denied">Notifications are off. Murmur still works; you can turn them on later in Android settings.</string>
+
+    <string name="onb_mode_title">How much detail do you want?</string>
+    <string name="onb_mode_simple">Simple</string>
+    <string name="onb_mode_simple_body">Apps, destinations and one-tap blocking, in plain words.</string>
+    <string name="onb_mode_pro">Pro</string>
+    <string name="onb_mode_pro_body">Adds IP addresses, ports, protocols, raw payload bytes and PCAP export for Wireshark.</string>
+    <string name="onb_mode_footer">You can switch any time in Settings.</string>
+
+    <string name="vpn_disclosure_title">How Murmur uses Android\'s VPN</string>
+    <string name="vpn_disclosure_intro">Before you start, here is exactly what happens to your data.</string>
+    <string name="vpn_disclosure_vpn_h">A VPN that stays on this phone</string>
+    <string name="vpn_disclosure_vpn">Murmur uses Android\'s VpnService to create a local VPN on this device. Your apps\' network traffic passes through it so Murmur can show each connection and block the ones you choose.</string>
+    <string name="vpn_disclosure_leave_h">Nothing is sent to us or shared</string>
+    <string name="vpn_disclosure_leave">Murmur does not send your traffic, your connection history or any personal data to its developer or to anyone else. It has no accounts, analytics or ads. Your apps\' traffic goes to the same places it would without Murmur. DNS lookups go to the DNS server chosen in Settings (Cloudflare 1.1.1.1 unless you change it), as they would on any phone.</string>
+    <string name="vpn_disclosure_data_h">What Murmur records, and where</string>
+    <string name="vpn_disclosure_data">For each connection: the app, the destination name and IP address, port, protocol, times and amount of data. In Pro mode, also the first bytes of outgoing data. It is shown to you and kept only on this phone. You can clear it any time in Settings, and uninstalling Murmur deletes it.</string>
+    <string name="vpn_disclosure_tls_h">Encrypted stays encrypted</string>
+    <string name="vpn_disclosure_tls">Murmur does not decrypt HTTPS or read the contents of encrypted connections.</string>
+    <string name="vpn_disclosure_next">Next, Android will ask you to allow Murmur\'s connection request. You can stop the VPN any time from its notification.</string>
+    <string name="vpn_disclosure_accept">I understand, continue</string>
+    <string name="vpn_disclosure_decline">Not now</string>
+    <string name="vpn_disclosure_policy">Read the privacy policy</string>
+
+    <!-- ============ Settings ============ -->
+    <string name="set_title">Settings</string>
+    <string name="set_back">Back</string>
+
+    <string name="set_sec_appearance">Appearance</string>
+    <string name="set_theme">Theme</string>
+    <string name="set_theme_light">Light</string>
+    <string name="set_theme_dark">Dark</string>
+
+    <string name="set_sec_detail">Detail</string>
+    <string name="set_pro">Pro mode</string>
+    <string name="set_pro_body">Show IP addresses, ports, protocols, payload bytes and PCAP export.</string>
+
+    <string name="set_sec_protection">Protection</string>
+    <string name="set_threats">Block threats</string>
+    <string name="set_threats_body">Cancel connections to domains and addresses on the threat lists.</string>
+    <string name="set_boot">Start with the phone</string>
+    <string name="set_boot_body">Resume listening after a restart. Works once you have allowed Murmur\'s VPN request.</string>
+    <string name="set_always_on">Always-on VPN</string>
+    <string name="set_always_on_body">Let Android keep Murmur connected and restart it if it stops. Opens Android\'s VPN settings: tap the gear next to Murmur.</string>
+    <string name="set_battery">Battery optimisation</string>
+    <string name="set_battery_on">Android may pause Murmur in the background. Tap, choose All apps, find Murmur and set it to not optimised.</string>
+    <string name="set_battery_off">Murmur is exempt, so Android won\'t pause it in the background.</string>
+
+    <string name="set_sec_dns">DNS</string>
+    <string name="set_dns">DNS server</string>
+    <string name="set_dns_custom_label">Custom</string>
+    <string name="set_dns_dialog_title">DNS server</string>
+    <string name="set_dns_dialog_body">Where Murmur sends DNS lookups while it is listening. Takes effect the next time listening starts.</string>
+    <string name="set_dns_custom_field">IPv4 address</string>
+    <string name="set_dns_custom_help">For example 1.0.0.1</string>
+    <string name="set_dns_custom_error">Enter an IPv4 address such as 1.0.0.1</string>
+    <string name="set_save">Save</string>
+    <string name="set_cancel">Cancel</string>
+
+    <string name="set_sec_data">Your data</string>
+    <string name="set_clear">Clear connection log</string>
+    <string name="set_clear_body">Removes every connection on the board and captures saved for export. Block rules are kept.</string>
+    <string name="set_clear_confirm_title">Clear the connection log?</string>
+    <string name="set_clear_confirm_body">Every recorded connection and saved capture on this phone will be deleted. This can\'t be undone.</string>
+    <string name="set_clear_confirm">Clear</string>
+    <string name="set_cleared">Connection log cleared</string>
+    <string name="set_export">Export settings</string>
+    <string name="set_export_body">Save your preferences to a file. Contains no connection data.</string>
+    <string name="set_import">Import settings</string>
+    <string name="set_import_body">Restore preferences from an exported file.</string>
+    <string name="set_exported">Settings exported</string>
+    <string name="set_imported">Settings imported</string>
+    <string name="set_import_failed">That file isn\'t a Murmur settings export</string>
+    <string name="set_file_failed">Couldn\'t access that file</string>
+
+    <string name="set_sec_about">About</string>
+    <string name="set_privacy">Privacy policy</string>
+    <string name="set_privacy_body">Nothing you capture leaves this phone.</string>
+    <string name="set_disclosure">How Murmur uses the VPN</string>
+    <string name="set_licenses">Open-source licenses</string>
+    <string name="set_version">Version</string>
+    <string name="set_about_product">Murmur by DigiInn360</string>
+    <string name="set_about_version">Version %1$s (%2$d)</string>
+    <string name="set_about_body">Murmur is a DigiInn360 security product. It has no accounts, analytics or ads, and everything it records stays on this phone.</string>
+    <string name="set_about_engineered">Security engineered by DigiInn360</string>
+    <string name="set_website">Website</string>
+    <string name="set_no_app">No app on this phone can open that</string>
+    <string name="set_opens_external">Opens outside Murmur</string>
+
+    <string name="lic_title">Open-source licenses</string>
+    <string name="lic_intro">Murmur is built with these open-source components. Tap one to read its license.</string>
+    <string name="lic_ack_title">Acknowledgement</string>
+    <string name="lic_ack">Murmur is inspired by the ideas behind PCAPdroid and NoRoot Firewall. It is an independent implementation and contains no code from either project.</string>
+    <string name="set_source">Source code</string>
+    <string name="set_source_body">Murmur is open source under the Apache License 2.0. Read the code, report issues or contribute on GitHub.</string>
+</resources>

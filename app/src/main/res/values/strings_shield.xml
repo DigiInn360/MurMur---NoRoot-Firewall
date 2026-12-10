@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shield tab -->
+    <string name="sh_title">Shield</string>
+    <string name="sh_status_none">No threat-list matches this session</string>
+    <plurals name="sh_status_hits">
+        <item quantity="one">%1$d connection matched a threat list</item>
+        <item quantity="other">%1$d connections matched a threat list</item>
+    </plurals>
+    <plurals name="sh_status_checking">
+        <item quantity="one">Every destination is checked against %1$s rules from %2$d list, on this phone.</item>
+        <item quantity="other">Every destination is checked against %1$s rules from %2$d lists, on this phone.</item>
+    </plurals>
+    <string name="sh_status_cancelled">Murmur cancelled them. Each one is listed under the list that flagged it.</string>
+    <string name="sh_status_allowed">They were allowed because Cancel threats is off. Each one is listed under the list that flagged it.</string>
+    <string name="sh_status_not_running">Monitoring is off, so nothing is being checked right now.</string>
+    <string name="sh_start_monitoring">Start monitoring</string>
+    <plurals name="sh_group_count">
+        <item quantity="one">%1$d match</item>
+        <item quantity="other">%1$d matches</item>
+    </plurals>
+    <string name="sh_indicators">Matched indicators</string>
+
+    <string name="sh_protection">Protection</string>
+    <string name="sh_block_threats">Cancel threats</string>
+    <string name="sh_block_threats_body">Refuse connections to anything on an enabled threat list. When off, matches are still flagged but allowed through.</string>
+    <string name="sh_lockdown">Lockdown</string>
+    <string name="sh_lockdown_body">Block apps Murmur has never seen before until you allow them in Apps. Useful after installing something you don\'t fully trust.</string>
+
+    <string name="sh_private_dns_title">Private DNS is set to %1$s</string>
+    <string name="sh_private_dns_body">Android encrypts lookups to that server, so Murmur sees fewer domain names and can miss threat-list matches by domain. Address-based lists still work. For full coverage, set Private DNS to Automatic or Off.</string>
+    <string name="sh_private_dns_action">Open network settings</string>
+
+    <string name="sh_lists">Threat lists</string>
+    <string name="sh_update_now">Update now</string>
+    <string name="sh_updating">Updating…</string>
+    <plurals name="sh_rules">
+        <item quantity="one">%1$s rule</item>
+        <item quantity="other">%1$s rules</item>
+    </plurals>
+    <string name="sh_updated">Updated %1$s</string>
+    <string name="sh_never_downloaded">Not downloaded yet</string>
+    <string name="sh_ships_with_app">Ships with the app</string>
+    <string name="sh_off">Off</string>
+    <string name="sh_list_error">Last update failed: %1$s</string>
+    <string name="sh_auto_update">Update lists daily</string>
+    <string name="sh_auto_update_body">While Murmur is open it checks every hour and downloads any enabled list older than a day.</string>
+    <string name="sh_privacy_note">Lists are downloaded over HTTPS directly from each publisher. That download is the only thing Murmur fetches from the internet: your connections, statistics and captures never leave this phone, and matching happens on the device.</string>
+
+    <string name="sh_new_countries">New countries</string>
+    <string name="sh_new_countries_body">Apps that reached a country for the first time since Murmur started watching them. Not a threat by itself; worth a look if it surprises you.</string>
+    <string name="sh_new_country_row">%1$s reached %2$s</string>
+    <string name="sh_clear">Clear</string>
+
+    <!-- DigiInn360 Shield status panel -->
+    <string name="sh_panel_title">DigiInn360 Shield</string>
+    <string name="sh_field_status">STATUS</string>
+    <string name="sh_field_rules">RULES ON THIS PHONE</string>
+    <string name="sh_state_protected">PROTECTED</string>
+    <string name="sh_state_watching">WATCHING</string>
+    <string name="sh_state_paused">PAUSED</string>
+    <string name="sh_state_off">OFF</string>
+    <string name="sh_state_cd">Shield status: %1$s</string>
+    <string name="sh_state_body_protected">Every destination your apps reach is checked on this phone. Matches are cancelled before they connect.</string>
+    <string name="sh_state_body_watching">Destinations are checked, but matches are only flagged because Cancel threats is off.</string>
+    <string name="sh_state_body_paused">Monitoring is off, so nothing is being checked right now.</string>
+    <string name="sh_state_body_off">Every threat list is off. Turn one on below to start checking.</string>
+    <plurals name="sh_from_lists">
+        <item quantity="one">from %1$d list</item>
+        <item quantity="other">from %1$d lists</item>
+    </plurals>
+    <string name="sh_lists_updated">Lists updated %1$s</string>
+    <string name="sh_lists_builtin_only">Using the built-in list only</string>
+    <string name="sh_caught">Caught this session</string>
+    <string name="sh_word_active">ACTIVE</string>
+    <string name="sh_word_off">OFF</string>
+    <string name="sh_word_pending">NOT LOADED</string>
+    <string name="sh_word_updating">UPDATING</string>
+    <string name="sh_word_failed">FAILED</string>
+
+    <string name="sh_how_title">How DigiInn360 Shield works</string>
+    <string name="sh_how_1_title">Lists come from their publishers</string>
+    <string name="sh_how_1_body">Each list you turn on downloads over HTTPS straight from the group that maintains it. That is the only thing Murmur fetches.</string>
+    <string name="sh_how_2_title">Matching happens on this phone</string>
+    <string name="sh_how_2_body">Every destination your apps reach is checked against the lists stored inside Murmur. No lookup service is asked.</string>
+    <string name="sh_how_3_title">Matches are cancelled</string>
+    <string name="sh_how_3_body">With Cancel threats on, a match is refused before any data leaves. With it off, the match is flagged and allowed.</string>
+    <string name="sh_how_4_title">Nothing is uploaded</string>
+    <string name="sh_how_4_body">Your connections, statistics and captures never leave this phone.</string>
+
+    <!-- Stats tab -->
+    <string name="st_title">Stats</string>
+    <string name="st_export">Export connections</string>
+    <string name="st_share_csv">Share as CSV</string>
+    <string name="st_share_json">Share as JSON</string>
+    <string name="st_save_csv">Save CSV to…</string>
+    <string name="st_save_json">Save JSON to…</string>
+    <string name="st_share_chooser">Share export</string>
+    <string name="st_saved">Saved</string>
+    <string name="st_save_failed">Couldn\'t save the file</string>
+    <string name="st_empty_title">Nothing to count yet</string>
+    <string name="st_empty_body">Start monitoring and Murmur will tally which apps talk, to whom and how much. Everything is counted on this phone.</string>
+
+    <string name="st_report_title">This session</string>
+    <string name="st_share_report">Share summary</string>
+
+    <string name="st_traffic">Traffic, last 60 minutes</string>
+    <string name="st_mode_data">Data</string>
+    <string name="st_mode_connections">Connections</string>
+    <string name="st_legend_allowed">Allowed</string>
+    <string name="st_legend_cancelled">Cancelled</string>
+    <string name="st_legend_threat">Threat match</string>
+    <string name="st_chart_hint">Touch the chart to read a minute.</string>
+    <string name="st_now">now</string>
+
+    <string name="st_blocked_share">Allowed and cancelled</string>
+    <string name="st_top_apps">Top apps</string>
+    <string name="st_top_apps_body">By data used this session. Tap an app to see its connections and block it.</string>
+    <string name="st_destinations">Top destinations</string>
+    <string name="st_countries">Countries</string>
+    <string name="st_country_unknown">Country not known</string>
+    <string name="st_protocols">Protocols</string>
+    <string name="st_show_all">Show all %1$d</string>
+    <string name="st_show_less">Show fewer</string>
+
+    <string name="st_trackers">Tracking companies</string>
+    <string name="st_trackers_body">Known advertising and analytics services your apps contacted, recognised by domain. This is attribution, not a threat warning.</string>
+    <string name="st_block_company">Block</string>
+    <string name="st_unblock_company">Unblock</string>
+    <string name="st_company_blocked">Blocked %1$d %2$s domains</string>
+    <string name="st_company_unblocked">Unblocked %1$s</string>
+    <string name="st_undo">Undo</string>
+
+    <string name="st_week">Last 7 days</string>
+    <string name="st_week_body">Connections per day, kept on this phone for two weeks.</string>
+
+    <string name="st_pcap">Packet capture</string>
+    <string name="st_pcap_body">Records every packet into a file Wireshark opens directly. Files split at 64 MB and only the last four parts are kept. They stay on this phone until you share or save them.</string>
+    <string name="st_pcap_pro_hint">Turn on Pro mode in Settings to record packets to a PCAP file for Wireshark.</string>
+    <string name="st_pcap_start">Start recording</string>
+    <string name="st_pcap_stop">Stop recording</string>
+    <string name="st_pcap_idle_capture">Recording only captures while monitoring is on.</string>
+    <string name="st_pcap_recordings">Recordings</string>
+    <string name="st_share">Share</string>
+    <string name="st_save">Save to…</string>
+    <string name="st_delete">Delete</string>
+</resources>

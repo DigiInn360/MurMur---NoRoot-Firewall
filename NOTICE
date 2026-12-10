@@ -1,0 +1,16 @@
+Murmur by DigiInn360
+Copyright 2026 DigiInn360 (https://digiinn360.com)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The DigiInn360 name, logo and mark (app/src/main/res/drawable-nodpi/digiinn360_*,
+site/assets/brand/, store/brand/) are trademarks of DigiInn360. They are included so that
+official builds carry the DigiInn360 brand; they are not licensed for use in derivative products.
+
+This product bundles the following third-party fonts, licensed under the SIL Open Font
+License 1.1 (full texts in licenses/):
+  - Barlow and Barlow Condensed, Copyright 2017 The Barlow Project Authors
+  - JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors
+
+At build time it depends on AndroidX, Jetpack Compose, Material Components, Kotlin,
+kotlinx.coroutines and kotlinx.serialization, licensed under the Apache License 2.0.

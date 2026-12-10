@@ -1,0 +1,21 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+*.jks
+
+# JVM / Kotlin crash and cache files
+hs_err_pid*.log
+replay_pid*.log
+.kotlin/
+.DS_Store
+Thumbs.db
+# Signing material never belongs in the repo
+*.keystore
+keystore.properties
+*.p12
+*.pem
+.env*
+.impeccable/

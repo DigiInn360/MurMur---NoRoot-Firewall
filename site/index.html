@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmur by DigiInn360: no-root firewall and network monitor for Android</title>
+<meta name="description" content="Murmur by DigiInn360. See every connection the apps on your Android phone make, and block the ones you don't trust. No root, no account, and nothing leaves your phone.">
+<link rel="canonical" href="https://digiinn360.github.io/MurMur---NoRoot-Firewall/">
+<meta name="theme-color" content="#001733">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Murmur by DigiInn360: hear what your apps are saying">
+<meta property="og:site_name" content="Murmur by DigiInn360">
+<meta property="og:image" content="https://digiinn360.github.io/MurMur---NoRoot-Firewall/assets/brand/digiinn360_mark.png">
+<meta property="og:description" content="A no-root firewall and network monitor for Android. Every connection on a live departure board, processed on your phone.">
+<meta property="og:url" content="https://digiinn360.github.io/MurMur---NoRoot-Firewall/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/brand/digiinn360_mark.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/digiinn360_mark.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Murmur","alternateName":"Murmur by DigiInn360","operatingSystem":"Android 8.0 or later","applicationCategory":"SecurityApplication","description":"No-root firewall and network monitor for Android. All processing happens on the device.","author":{"@type":"Organization","name":"DigiInn360"},"publisher":{"@type":"Organization","name":"DigiInn360","logo":"https://digiinn360.github.io/MurMur---NoRoot-Firewall/assets/brand/digiinn360_logo_ink.png"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="./" aria-label="Murmur by DigiInn360, home">
+      <img src="assets/brand/digiinn360_mark.png" alt="" width="30" height="36">
+      <span class="mark-text"><span class="name">Murmur</span><span class="by">by DigiInn360</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#board">The board</a>
+      <a class="hide-sm" href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#get">Get it</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <h1 id="hero-title">Every app on your phone is talking.</h1>
+        <div class="hero-side">
+          <p class="lede"><strong>Murmur shows you who it talks to.</strong> A DigiInn360 firewall and network monitor for Android that needs no root. Every connection lands on a live departure board, and you can cancel any of them with one tap.</p>
+          <div class="ctas">
+                    <a class="btn" href="https://play.google.com/store/apps/details?id=com.digiinn360.murmur" data-placeholder="play-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.6l15.8-9.2c.4-.2.4-.8 0-1L4.9 2.2c-.4-.2-.9.1-.9.6Z"/></svg>
+              <span class="btn-stack"><span class="sub">Coming soon to</span>Google Play</span>
+            </a>
+            <a class="textlink" href="#privacy">What stays on your phone</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="board" data-board aria-labelledby="board-cap">
+        <div class="board-head" aria-hidden="true">
+          <span>TIME</span><span>DESTINATION</span><span class="h-app">APP</span><span>STATUS</span>
+        </div>
+        <div aria-hidden="true">
+          <div class="board-row" data-kind="DONE">
+            <span class="f-time">08:12</span><span class="f-dest">WEATHER.EXAMPLE.COM</span>
+            <span class="meta"><span class="f-app">WEATHER</span><span class="f-status">DONE</span></span>
+          </div>
+          <div class="board-row" data-kind="CANCELLED">
+            <span class="f-time">08:13</span><span class="f-dest">ADS.TRACKER.EXAMPLE</span>
+            <span class="meta"><span class="f-app">FLASHLIGHT</span><span class="f-status">CANCELLED</span></span>
+          </div>
+          <div class="board-row" data-kind="LIVE">
+            <span class="f-time">08:14</span><span class="f-dest">MAPS.EXAMPLE.NET</span>
+            <span class="meta"><span class="f-app">MAPS</span><span class="f-status">LIVE</span></span>
+          </div>
+          <div class="board-row" data-kind="THREAT">
+            <span class="f-time">08:15</span><span class="f-dest">C2.BADHOST.EXAMPLE</span>
+            <span class="meta"><span class="f-app">WALLPAPERS</span><span class="f-status">THREAT</span></span>
+          </div>
+          <div class="board-row" data-kind="LIVE">
+            <span class="f-time">08:16</span><span class="f-dest">SYNC.NOTES.EXAMPLE</span>
+            <span class="meta"><span class="f-app">NOTES</span><span class="f-status">LIVE</span></span>
+          </div>
+        </div>
+        <figcaption class="board-foot" id="board-cap">
+          <span><span class="live-dot" aria-hidden="true"></span>Example board: the times follow your clock, the departures are illustrations.</span>
+          <span>On your phone, these are your apps.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="board" aria-labelledby="board-title">
+    <div class="wrap">
+      <h2 class="h2" id="board-title">Read it like a station board.</h2>
+      <p class="copy">Each line is one connection leaving your phone. You don't need to know what a port is to see that a flashlight app just tried to reach an ad server, and to cancel it.</p>
+      <dl class="legend">
+        <div><dt><span class="tag live">LIVE</span></dt><dd>The connection is open and data is moving.</dd></div>
+        <div><dt><span class="tag done">DONE</span></dt><dd>It finished. Murmur keeps the line so you can see how much it sent.</dd></div>
+        <div><dt><span class="tag cancelled">CANCELLED</span></dt><dd>Your rules blocked it: the app, the domain, or lockdown for new apps.</dd></div>
+        <div><dt><span class="tag threat">THREAT</span></dt><dd>The destination is on a public threat list. The flag names the list.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 class="h2" id="features-title">Everything it does, on one timetable.</h2>
+      <ul class="timetable">
+        <li><h3>Live connections</h3><p>Every app's traffic as it happens: destination, country and data used.</p><span class="plat">Board</span></li>
+        <li><h3>Block an app</h3><p>One tap takes an app offline, on Wi-Fi and mobile data alike.</p><span class="plat">Apps</span></li>
+        <li><h3>Block a domain</h3><p>Silence one address, or a whole family of subdomains, for every app at once.</p><span class="plat">Apps</span></li>
+        <li><h3>Lockdown</h3><p>New apps stay offline until you let them through.</p><span class="plat">Apps</span></li>
+        <li><h3>Threat detection</h3><p>Destinations on public threat lists are flagged, and can be cancelled automatically.</p><span class="plat">Shield</span></li>
+        <li><h3>Traffic stats</h3><p>Which apps and destinations moved the most data, and when.</p><span class="plat">Stats</span></li>
+        <li><h3>Your DNS</h3><p>Choose Cloudflare, Quad9, Google, AdGuard or your own resolver.</p><span class="plat">Settings</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="pro" aria-labelledby="pro-title">
+    <div class="wrap pro">
+      <div>
+        <h2 class="h2" id="pro-title">Pro mode shows the packets.</h2>
+        <p class="copy">One switch turns the plain board into a field tool for security testing, with no computer attached.</p>
+        <ul>
+          <li><strong>Addresses and ports</strong> on every line, with protocol detection.</li>
+          <li><strong>Payload bytes</strong>: the first bytes of outgoing data, in hex.</li>
+          <li><strong>PCAP export</strong> you can open straight in Wireshark.</li>
+        </ul>
+      </div>
+      <pre class="hex" tabindex="0" aria-label="Example of the payload view: the start of a TLS handshake, shown as hexadecimal bytes"><span class="cap">Payload head: TLS ClientHello</span><b>0000</b>  16 03 01 02 00 01 00 01  fc 03 03 5a 9e 41 c7 0d
+<b>0010</b>  8b 2f e4 91 33 6a 0c 7d  52 18 b0 e9 a4 66 21 f3
+<b>0020</b>  9c 47 d8 15 be 02 7a 3e  20 c1 58 0f 94 6d 2b a7
+<b>0030</b>  e3 19 44 b8 70 d2 5c 8e  a1 06 3f 97 cb 24 e0 69
+<b>0040</b>  00 22 13 01 13 03 13 02  c0 2b c0 2f cc a9 cc a8
+<b>0050</b>  c0 2c c0 30 c0 0a c0 09  c0 13 c0 14 00 9c 00 9d</pre>
+    </div>
+  </section>
+
+  <section class="band" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <h2 class="statement" id="privacy-title">Nothing leaves the phone.</h2>
+      <div class="truths">
+        <div>
+          <h3>A VPN that never goes anywhere</h3>
+          <p>Murmur uses Android's VPN feature to see traffic, but the VPN lives on your phone. There is no Murmur server for your traffic to pass through.</p>
+        </div>
+        <div>
+          <h3>No accounts, no analytics</h3>
+          <p>No sign-up, no tracking SDKs, no ads. The connection log is stored on the device and you can clear it whenever you like.</p>
+        </div>
+        <div>
+          <h3>Encrypted stays encrypted</h3>
+          <p>Murmur reads where a connection goes, not what it says. It does not decrypt HTTPS.</p>
+        </div>
+      </div>
+      <p class="copy" style="margin-top:40px"><a href="privacy.html">Read the full privacy policy</a>, including what happens to DNS lookups.</p>
+    </div>
+  </section>
+
+  <section class="band" id="maker" aria-labelledby="maker-title">
+    <div class="wrap maker">
+      <div class="maker-plate">
+        <img class="logo" src="assets/brand/digiinn360_logo_white.png" alt="DigiInn360" width="320" height="96">
+        <p class="sig">Security engineered by <b>DigiInn360</b></p>
+      </div>
+      <div>
+        <h2 class="h2" id="maker-title">Built by DigiInn360.</h2>
+        <p class="copy">Murmur is a DigiInn360 security product. The same red you see on a <span class="tag cancelled">CANCELLED</span> line is the DigiInn360 red: it only appears when protection is acting for you.</p>
+        <p class="copy">DigiInn360 builds Murmur to run entirely on your phone. There is no DigiInn360 server in the path of your traffic and no account to create.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 class="h2" id="faq-title">Before you install</h2>
+      <div class="faq">
+        <details>
+          <summary>Does it need root?<span class="pm" aria-hidden="true"></span></summary>
+          <p>No. Murmur works on any phone running Android 8.0 or later by using Android's built-in VPN interface.</p>
+        </details>
+        <details>
+          <summary>Can I use it with another VPN?<span class="pm" aria-hidden="true"></span></summary>
+          <p>No. Android runs one VPN at a time, so starting Murmur pauses any other VPN app, and the other way round.</p>
+        </details>
+        <details>
+          <summary>Why does a key icon and a notification appear?<span class="pm" aria-hidden="true"></span></summary>
+          <p>Android shows both whenever a VPN is active. The notification is also your one-tap way to stop Murmur.</p>
+        </details>
+        <details>
+          <summary>Will it drain my battery?<span class="pm" aria-hidden="true"></span></summary>
+          <p>Every packet passes through Murmur, so it does use some power while it listens. Stop it from the notification or the Quick Settings tile when you don't need it.</p>
+        </details>
+        <details>
+          <summary>Who made it?<span class="pm" aria-hidden="true"></span></summary>
+          <p>DigiInn360. Murmur is a DigiInn360 security product. It is inspired by the ideas behind open-source tools such as PCAPdroid and NoRoot Firewall, and is its own implementation.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="get">
+  <div class="wrap">
+    <div class="foot-brand">
+      <a href="https://digiinn360.com"><img src="assets/brand/digiinn360_logo_white.png" alt="DigiInn360" width="100" height="30"></a>
+      <span>Security engineered by DigiInn360</span>
+    </div>
+    <p class="foot-big" aria-hidden="true">Murmur<span class="by">by <em>DigiInn360</em></span></p>
+    <div class="foot-grid">
+      <div>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.digiinn360.murmur" data-placeholder="play-badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.6l15.8-9.2c.4-.2.4-.8 0-1L4.9 2.2c-.4-.2-.9.1-.9.6Z"/></svg>
+          <span class="btn-stack"><span class="sub">Coming soon to</span>Google Play</span>
+        </a>
+        <p>Android 8.0 or later. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/DigiInn360/MurMur---NoRoot-Firewall">Source code on GitHub</a>
+        <a href="https://github.com/DigiInn360/MurMur---NoRoot-Firewall/releases">Download APK</a>
+        <a href="https://digiinn360.com">digiinn360.com</a>
+        <a href="mailto:business@digiinn360.com">Contact</a>
+      </nav>
+    </div>
+    <p><small>&copy; 2026 DigiInn360. Murmur is an open-source DigiInn360 product, licensed under Apache 2.0. Set in Barlow, Barlow Condensed and JetBrains Mono (SIL Open Font License). No cookies, no trackers on this site.</small></p>
+  </div>
+</footer>
+
+<script src="assets/board.js" defer></script>
+</body>
+</html>

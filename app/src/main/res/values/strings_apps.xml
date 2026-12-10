@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Apps tab -->
+    <string name="apps_title">Apps</string>
+    <string name="apps_search_hint">Search apps</string>
+    <string name="apps_search_clear">Clear search</string>
+    <string name="apps_blocked_domains_action">Blocked domains</string>
+    <string name="apps_more_action">More options</string>
+    <string name="apps_export_rules">Export rules</string>
+    <string name="apps_import_rules">Import rules</string>
+    <string name="apps_export_chooser">Share Murmur rules</string>
+
+    <string name="apps_sort_data">Data used</string>
+    <string name="apps_sort_name">Name</string>
+    <string name="apps_sort_recent">Recent</string>
+    <string name="apps_sort_label">Sort: %1$s</string>
+    <string name="apps_filter_blocked">Blocked only</string>
+    <string name="apps_filter_system">System apps</string>
+
+    <string name="apps_lockdown_title">Lockdown</string>
+    <string name="apps_lockdown_off_body">Keep apps you install from now on offline until you allow them.</string>
+    <string name="apps_lockdown_on_body">On. Apps installed after you turned this on stay offline until you allow them.</string>
+    <string name="apps_lockdown_on_snack">Lockdown on. New apps stay offline until you allow them.</string>
+    <string name="apps_lockdown_off_snack">Lockdown off. New apps can reach the internet.</string>
+    <plurals name="apps_lockdown_waiting">
+        <item quantity="one">%1$d new app is waiting for your decision.</item>
+        <item quantity="other">%1$d new apps are waiting for your decision.</item>
+    </plurals>
+
+    <string name="apps_lockdown_honest">Apps already on this phone keep their current rules. Lockdown only works while monitoring is on.</string>
+    <string name="apps_word_on">ON</string>
+    <string name="apps_word_off">OFF</string>
+
+    <string name="apps_board_title">Firewall</string>
+    <string name="apps_tag_cancelled">CANCELLED</string>
+    <string name="apps_board_quiet">No traffic yet this session. Counts update as apps connect.</string>
+    <plurals name="apps_board_live">
+        <item quantity="one">%1$d app active in the last minute · %2$s this session</item>
+        <item quantity="other">%1$d apps active in the last minute · %2$s this session</item>
+    </plurals>
+    <string name="apps_live_cd">Active in the last minute</string>
+    <string name="apps_share_cd">%1$s of this session\'s data</string>
+    <string name="apps_detail_total">DATA THIS SESSION</string>
+    <string name="apps_detail_share">%1$s of all session data</string>
+
+    <string name="apps_no_traffic">No traffic this session</string>
+    <plurals name="apps_usage">
+        <item quantity="one">%1$s · %2$d connection</item>
+        <item quantity="other">%1$s · %2$d connections</item>
+    </plurals>
+    <string name="apps_access_for">Internet access for %1$s</string>
+    <string name="apps_state_allowed">Allowed</string>
+    <string name="apps_state_blocked">Blocked</string>
+    <string name="apps_state_blocked_until">Blocked until %1$s</string>
+    <string name="apps_state_held">New app, held by lockdown</string>
+    <string name="apps_state_limited_now">Blocked right now by a condition</string>
+    <string name="apps_state_limited">Allowed, with conditions</string>
+    <string name="apps_tag_allowed">ALLOWED</string>
+    <string name="apps_tag_held">HELD</string>
+    <string name="apps_tag_limited">LIMITED</string>
+    <string name="apps_cond_mobile">on mobile data</string>
+    <string name="apps_cond_wifi">on Wi-Fi</string>
+    <string name="apps_cond_screen">when screen is off</string>
+    <string name="apps_cond_summary">Blocked %1$s</string>
+    <string name="apps_row_description">%1$s, %2$s, %3$s</string>
+
+    <string name="apps_blocked_snack">%1$s blocked</string>
+    <string name="apps_allowed_snack">%1$s allowed</string>
+    <string name="apps_undo">Undo</string>
+    <string name="apps_empty_search">No apps match “%1$s”.</string>
+    <string name="apps_empty_blocked">No blocked apps. Turn an app’s switch off to block it.</string>
+    <string name="apps_empty">No apps that use the internet were found.</string>
+    <string name="apps_loading">Reading installed apps…</string>
+
+    <!-- Selection / bulk -->
+    <plurals name="apps_selected">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <string name="apps_select_hint">Long-press an app to select several.</string>
+    <string name="apps_selection_close">Stop selecting</string>
+    <string name="apps_select_all">Select all shown</string>
+    <string name="apps_bulk_block">Block selected</string>
+    <string name="apps_bulk_allow">Allow selected</string>
+    <plurals name="apps_bulk_blocked_snack">
+        <item quantity="one">%1$d app blocked</item>
+        <item quantity="other">%1$d apps blocked</item>
+    </plurals>
+    <plurals name="apps_bulk_allowed_snack">
+        <item quantity="one">%1$d app allowed</item>
+        <item quantity="other">%1$d apps allowed</item>
+    </plurals>
+    <string name="apps_selected_state">Selected</string>
+    <string name="apps_not_selected_state">Not selected</string>
+
+    <!-- Import / export -->
+    <string name="apps_import_title">Import rules</string>
+    <string name="apps_import_body">Paste rules exported from Murmur. Matching apps take the imported rule; domains are added to your list.</string>
+    <string name="apps_import_field">Rules (JSON)</string>
+    <string name="apps_import_confirm">Import</string>
+    <string name="apps_import_bad">That doesn’t look like a Murmur rules file.</string>
+    <plurals name="apps_import_done">
+        <item quantity="one">Imported %1$d rule</item>
+        <item quantity="other">Imported %1$d rules</item>
+    </plurals>
+    <string name="apps_cancel">Cancel</string>
+    <string name="apps_paste">Paste from clipboard</string>
+
+    <!-- App detail -->
+    <string name="apps_back">Back</string>
+    <string name="apps_detail_access">Internet access</string>
+    <string name="apps_detail_block_for">Block for a while</string>
+    <string name="apps_detail_15m">15 min</string>
+    <string name="apps_detail_1h">1 hour</string>
+    <string name="apps_detail_8h">8 hours</string>
+    <string name="apps_detail_block_for_cd">Block for %1$s</string>
+    <string name="apps_detail_allow_now">Allow now</string>
+    <string name="apps_detail_held_body">This app was installed after you turned on lockdown, so it can’t reach the internet yet.</string>
+    <string name="apps_detail_allow">Allow this app</string>
+    <string name="apps_detail_conditions">Only block when</string>
+    <string name="apps_detail_cond_mobile">On mobile data</string>
+    <string name="apps_detail_cond_wifi">On Wi-Fi</string>
+    <string name="apps_detail_cond_screen">While the screen is off</string>
+    <string name="apps_detail_cond_screen_body">Stops background syncing while you’re not using the phone.</string>
+    <string name="apps_detail_cond_disabled">Applies once access is allowed.</string>
+    <string name="apps_detail_now_wifi">You’re on Wi-Fi now.</string>
+    <string name="apps_detail_now_mobile">You’re on mobile data now.</string>
+    <string name="apps_detail_note">Note</string>
+    <string name="apps_detail_note_hint">Why you allowed or blocked this app</string>
+    <string name="apps_detail_sent">Sent</string>
+    <string name="apps_detail_received">Received</string>
+    <string name="apps_detail_connections">Connections</string>
+    <string name="apps_detail_refused">Refused</string>
+    <string name="apps_detail_destinations">Destinations</string>
+    <string name="apps_detail_destinations_body">Blocking a destination blocks it for every app.</string>
+    <string name="apps_detail_dest_access">Allow %1$s</string>
+    <string name="apps_detail_show_all">Show all %1$d</string>
+    <string name="apps_detail_recent">Recent connections</string>
+    <string name="apps_detail_no_traffic">Nothing from this app yet this session. Start capture from the Board and use the app to see where it connects.</string>
+    <string name="apps_detail_system_warning">This is part of Android. Blocking it can stop other apps, DNS or updates from working.</string>
+    <string name="apps_detail_unknown">Unknown app</string>
+    <string name="apps_domain_blocked_snack">%1$s blocked for all apps</string>
+    <string name="apps_domain_allowed_snack">%1$s allowed</string>
+    <string name="apps_temp_snack">%1$s blocked until %2$s</string>
+
+    <!-- Blocked domains -->
+    <string name="domains_title">Blocked domains</string>
+    <string name="domains_add_field">Domain to block</string>
+    <string name="domains_add_hint">ads.example.com or *.example.com</string>
+    <string name="domains_add_help">Start with *. to block a site and everything under it.</string>
+    <string name="domains_add_invalid">Enter a domain like ads.example.com.</string>
+    <string name="domains_add_exists">Already blocked.</string>
+    <string name="domains_add">Block</string>
+    <string name="domains_paste_list">Paste a list</string>
+    <string name="domains_paste_title">Paste a blocklist</string>
+    <string name="domains_paste_body">One domain per line. Hosts files (0.0.0.0 example.com) and adblock lines (||example.com^) work too. Lines starting with # are ignored.</string>
+    <string name="domains_paste_field">Domains</string>
+    <string name="domains_paste_confirm">Add to list</string>
+    <string name="domains_import_result">Added %1$d · %2$d already blocked · %3$d unreadable</string>
+    <string name="domains_wildcard_sub">Includes every subdomain</string>
+    <string name="domains_exact_sub">This exact host</string>
+    <string name="domains_remove">Unblock %1$s</string>
+    <string name="domains_removed_snack">%1$s unblocked</string>
+    <string name="domains_empty">No blocked domains yet. Add one above, paste a list, or block a destination from any app.</string>
+    <string name="domains_filter">Filter list</string>
+    <plurals name="domains_count">
+        <item quantity="one">%1$d domain blocked for every app</item>
+        <item quantity="other">%1$d domains blocked for every app</item>
+    </plurals>
+</resources>

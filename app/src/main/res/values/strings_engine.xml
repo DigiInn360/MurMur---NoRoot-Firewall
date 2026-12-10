@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="engine_channel_name">Capture status</string>
+    <string name="engine_channel_desc">Shown while Murmur watches network traffic. Required by Android for the local VPN.</string>
+    <string name="engine_notif_title">Murmur · DigiInn360 Shield active</string>
+    <string name="engine_notif_subtext">DigiInn360</string>
+    <string name="engine_notif_expanded">%1$d connections · %2$d cancelled\n↑ %3$s sent  ↓ %4$s received\nTraffic stays on this phone. Security engineered by DigiInn360.</string>
+    <string name="engine_notif_starting">Starting…</string>
+    <string name="engine_notif_counters">↑ %1$s  ↓ %2$s · %3$d connections · %4$d cancelled</string>
+    <string name="engine_notif_stop">Stop</string>
+    <string name="engine_tile_label">Murmur</string>
+    <string name="engine_tile_running">Watching</string>
+    <string name="engine_tile_stopped">Off</string>
+    <string name="engine_tile_starting">Starting</string>
+    <string name="engine_error_no_consent">VPN permission is missing. Open Murmur to start capture.</string>
+    <string name="engine_error_establish">Android refused to start the VPN. Another VPN may be set as always-on.</string>
+    <string name="engine_session_name">Murmur</string>
+    <string name="engine_channel_new_apps">New apps held by lockdown</string>
+    <string name="engine_new_app_title">%1$s wants internet</string>
+    <string name="engine_new_app_text">Lockdown is holding it. Open Murmur to allow or keep it blocked.</string>
+</resources>

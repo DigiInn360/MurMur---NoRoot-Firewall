@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stats redesign (board session panel, per-minute chart, ranked rows, breakdown) -->
+    <string name="st_since">Since %1$s</string>
+    <string name="st_board_connections">Connections</string>
+    <string name="st_board_cancelled">Cancelled</string>
+    <string name="st_board_threats">Threat matches</string>
+    <string name="st_board_data">Data moved</string>
+    <string name="st_per_minute">Departures per minute</string>
+    <string name="st_window">Last %1$d minutes. Touch or drag the chart to read a minute.</string>
+    <string name="st_y_connections">Connections</string>
+    <string name="st_y_data">Data</string>
+    <string name="st_x_time">Time</string>
+    <string name="st_down">Down</string>
+    <string name="st_up">Up</string>
+    <string name="st_breakdown">Departures by country and protocol</string>
+    <string name="st_by_country">Country</string>
+    <string name="st_by_protocol">Protocol</string>
+    <string name="st_breakdown_country_body">Where this session\'s data went, by the country of each destination\'s address.</string>
+    <string name="st_breakdown_protocol_body">How apps connected, by number of connections.</string>
+    <string name="st_open_app">open app details</string>
+    <string name="st_of_data">%1$s of data</string>
+    <string name="st_of_connections">%1$s of connections</string>
+</resources>
